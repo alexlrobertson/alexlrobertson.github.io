@@ -1,0 +1,2327 @@
+[
+  {
+    "name": "A Shooter Born in Heaven",
+    "id": "a-shooter-born-in-heaven",
+    "prerequisites": [
+      "farming-part-3"
+    ],
+    "kappaRequired": true,
+    "description": "Kill 3 PMCs, for Mechanic."
+  },
+  {
+    "name": "A fuel matter",
+    "id": "a-fuel-matter",
+    "prerequisites": [
+      "only-business"
+    ],
+    "kappaRequired": true,
+    "description": "Mark Fuel Tanks 1; Mark Fuel Tanks 2, for Ragman."
+  },
+  {
+    "name": "Acquaintance",
+    "id": "acquaintance",
+    "prerequisites": [
+      "introduction"
+    ],
+    "kappaRequired": true,
+    "description": "Find 3 Iskra in raid; Find 2 Noodles in raid; and more, for Jaeger."
+  },
+  {
+    "name": "Ambulance",
+    "id": "ambulance",
+    "prerequisites": [
+      "the-survivalist-path-cold-blooded"
+    ],
+    "kappaRequired": true,
+    "description": "Find 2 CMS in raid; Find 1 Defibrillator in raid, for Jaeger."
+  },
+  {
+    "name": "An apple a day - keeps the doctor away",
+    "id": "an-apple-a-day-keeps-the-doctor-away",
+    "prerequisites": [
+      "health-care-privacy-part-3"
+    ],
+    "kappaRequired": true,
+    "description": "Hand over 400000 RUB, for Therapist."
+  },
+  {
+    "name": "Anesthesia",
+    "id": "anesthesia",
+    "prerequisites": [
+      "shaking-up-teller"
+    ],
+    "kappaRequired": true,
+    "description": "Mark Trading post 1; Mark Trading post 2; and more, for Prapor."
+  },
+  {
+    "name": "Athlete",
+    "id": "athlete",
+    "prerequisites": [
+      "health-care-privacy-part-4"
+    ],
+    "kappaRequired": true,
+    "description": "Reach level 10 Health skill, for Therapist."
+  },
+  {
+    "name": "BP depot",
+    "id": "bp-depot",
+    "prerequisites": [
+      "delivery-from-the-past"
+    ],
+    "kappaRequired": true,
+    "description": "Mark Tanker 1; Mark Tanker 2; and more, for Prapor."
+  },
+  {
+    "name": "Back door",
+    "id": "back-door",
+    "prerequisites": [
+      "surplus-goods"
+    ],
+    "kappaRequired": true,
+    "description": "Locate Unpowered secret exit, for Mechanic."
+  },
+  {
+    "name": "Bad habit",
+    "id": "bad-habit",
+    "prerequisites": [
+      "farming-part-2"
+    ],
+    "kappaRequired": true,
+    "description": "Find 5 Malboro in raid; Find 5 Strike in raid; and more, for Mechanic."
+  },
+  {
+    "name": "Bad rep evidence",
+    "id": "bad-rep-evidence",
+    "prerequisites": [
+      "bp-depot"
+    ],
+    "kappaRequired": true,
+    "description": "Obtain the Bunkhouse; Find Secure case for documents 0031 on a map, for Prapor."
+  },
+  {
+    "name": "Big customer",
+    "id": "big-customer",
+    "prerequisites": [
+      "chemical-part-3"
+    ],
+    "kappaRequired": true,
+    "description": "Mark Transport van, for Prapor."
+  },
+  {
+    "name": "Big sale",
+    "id": "big-sale",
+    "prerequisites": [
+      "only-business"
+    ],
+    "kappaRequired": true,
+    "description": "Locate AVOKADO; Locate KOSTIN; and more, for Ragman."
+  },
+  {
+    "name": "Booze",
+    "id": "booze",
+    "prerequisites": [
+      "long-line"
+    ],
+    "kappaRequired": true,
+    "description": "Find 10 Vodka in raid; Find 10 Whiskey in raid; and more, for Ragman."
+  },
+  {
+    "name": "Broadcast",
+    "id": "broadcast",
+    "prerequisites": [
+      "farming-part-2"
+    ],
+    "kappaRequired": true,
+    "description": "Obtain the OR; Locate The hidden recording studio; and more, for Mechanic."
+  },
+  {
+    "name": "Bullshit",
+    "id": "bullshit",
+    "prerequisites": [
+      "chumming"
+    ],
+    "kappaRequired": true,
+    "description": "Do not kill any scavs until the quest is completed; Find False flash drive on a map; and more, for Skier."
+  },
+  {
+    "name": "Calibration",
+    "id": "calibration",
+    "prerequisites": [],
+    "kappaRequired": false,
+    "description": "Kill 20 PMCs, for Mechanic."
+  },
+  {
+    "name": "Capturing Outposts",
+    "id": "capturing-outposts",
+    "prerequisites": [
+      "the-punisher-part-6"
+    ],
+    "kappaRequired": true,
+    "description": "Kill 12 PMCs, for Prapor."
+  },
+  {
+    "name": "Car repair",
+    "id": "car-repair",
+    "prerequisites": [
+      "pharmacist"
+    ],
+    "kappaRequired": true,
+    "description": "Find 4 Car battery in raid; Find 8 SPlug in raid, for Therapist."
+  },
+  {
+    "name": "Cargo X - Part 1",
+    "id": "cargo-x-part-1",
+    "prerequisites": [
+      "spa-tour-part-7"
+    ],
+    "kappaRequired": true,
+    "description": "Obtain the E306 San or E308 San; Find Toughbook reinforced laptop on a map, for Peacekeeper."
+  },
+  {
+    "name": "Cargo X - Part 2",
+    "id": "cargo-x-part-2",
+    "prerequisites": [
+      "cargo-x-part-1"
+    ],
+    "kappaRequired": true,
+    "description": "Find Docs 0013 on a map, for Peacekeeper."
+  },
+  {
+    "name": "Cargo X - Part 3",
+    "id": "cargo-x-part-3",
+    "prerequisites": [
+      "cargo-x-part-2"
+    ],
+    "kappaRequired": true,
+    "description": "Locate Hidden Terragroup cargo, for Peacekeeper."
+  },
+  {
+    "name": "Cargo X - Part 4",
+    "id": "cargo-x-part-4",
+    "prerequisites": [
+      "cargo-x-part-3"
+    ],
+    "kappaRequired": true,
+    "description": "Mark TerraGroup cargo, for Peacekeeper."
+  },
+  {
+    "name": "Charisma brings success",
+    "id": "charisma-brings-success",
+    "prerequisites": [
+      "sew-it-good-part-4"
+    ],
+    "kappaRequired": true,
+    "description": "Reach level 10 Charisma skill, for Ragman."
+  },
+  {
+    "name": "Checking",
+    "id": "checking",
+    "prerequisites": [
+      "debut"
+    ],
+    "kappaRequired": true,
+    "description": "Obtain the Machinery; Find bronze pocket watch on a map, for Prapor."
+  },
+  {
+    "name": "Chemical - Part 1",
+    "id": "chemical-part-1",
+    "prerequisites": [
+      "golden-swag"
+    ],
+    "kappaRequired": true,
+    "description": "Obtain the Dorm 220; Find Docs 0013 on a map, for Skier."
+  },
+  {
+    "name": "Chemical - Part 2",
+    "id": "chemical-part-2",
+    "prerequisites": [
+      "chemical-part-1"
+    ],
+    "kappaRequired": true,
+    "description": "Obtain the Dorm 220; Find Sealed letter (TerraGroup) on a map; and more, for Skier."
+  },
+  {
+    "name": "Chemical - Part 3",
+    "id": "chemical-part-3",
+    "prerequisites": [
+      "chemical-part-2"
+    ],
+    "kappaRequired": true,
+    "description": "Find Syringe with a chemical on a map, for Skier."
+  },
+  {
+    "name": "Chemical - Part 4",
+    "id": "chemical-part-4",
+    "prerequisites": [
+      "chemical-part-3"
+    ],
+    "kappaRequired": true,
+    "description": "Mark Transport van, for Skier."
+  },
+  {
+    "name": "Chemistry closet",
+    "id": "chemistry-closet",
+    "prerequisites": [
+      "anesthesia",
+      "colleagues-part-1"
+    ],
+    "kappaRequired": true,
+    "description": "Obtain the San tape; Locate Sanitar's office, for Mechanic."
+  },
+  {
+    "name": "Chumming",
+    "id": "chumming",
+    "prerequisites": [
+      "informed-means-armed"
+    ],
+    "kappaRequired": true,
+    "description": "Plant GoldChain; Kill 5 PMCs, for Skier."
+  },
+  {
+    "name": "Classified technologies",
+    "id": "classified-technologies",
+    "prerequisites": [
+      "revision-part-1"
+    ],
+    "kappaRequired": true,
+    "description": "Find T-90M Commander control panel on a map, for Peacekeeper."
+  },
+  {
+    "name": "Cleaner",
+    "id": "cleaner",
+    "prerequisites": [
+      "the-guide"
+    ],
+    "kappaRequired": false,
+    "description": "Kill 50 Raiders, for Peacekeeper."
+  },
+  {
+    "name": "Colleagues - Part 1",
+    "id": "colleagues-part-1",
+    "prerequisites": [
+      "general-wares"
+    ],
+    "kappaRequired": true,
+    "description": "Locate Health resort group; Locate Pier group; and more, for Therapist."
+  },
+  {
+    "name": "Colleagues - Part 2",
+    "id": "colleagues-part-2",
+    "prerequisites": [
+      "colleagues-part-1"
+    ],
+    "kappaRequired": true,
+    "description": "Obtain the Cottage; Find Sanitar's surgery kit on a map; and more, for Therapist."
+  },
+  {
+    "name": "Colleagues - Part 3",
+    "id": "colleagues-part-3",
+    "prerequisites": [
+      "colleagues-part-2",
+      "rigged-game",
+      "chemistry-closet"
+    ],
+    "kappaRequired": true,
+    "description": "Do not kill Sanitar; Find 1 AHF1-M in raid; and more, for Therapist."
+  },
+  {
+    "name": "Collector",
+    "id": "collector",
+    "prerequisites": [
+      "shootout-picnic",
+      "postman-pat",
+      "perfect-mediator",
+      "insomnia",
+      "test-drive-pt-1",
+      "supply-plans",
+      "kind-of-sabotage",
+      "car-repair",
+      "decontamination-service",
+      "athlete",
+      "vitamins-part-2",
+      "peacekeeping-mission",
+      "silent-caliber",
+      "flint",
+      "setup",
+      "the-cult-part-2",
+      "psycho-sniper",
+      "the-guide",
+      "gunsmith-part-16",
+      "signal-part-4",
+      "insider",
+      "import",
+      "fertilizers",
+      "a-shooter-born-in-heaven",
+      "scavenger",
+      "make-ultra-great-again",
+      "minibus",
+      "charisma-brings-success",
+      "no-fuss-needed",
+      "living-high-is-not-a-crime-part-2",
+      "nostalgia",
+      "the-tarkov-shooter-part-8",
+      "colleagues-part-3",
+      "the-survivalist-path-combat-medic",
+      "ambulance",
+      "reserve",
+      "the-huntsman-path-controller",
+      "the-huntsman-path-evil-watchman",
+      "fishing-place",
+      "the-huntsman-path-justice",
+      "the-huntsman-path-sellout",
+      "the-huntsman-path-eraser-part-2",
+      "hunting-trip",
+      "operation-aquarius-part-2",
+      "regulated-materials",
+      "stirrup",
+      "mentor",
+      "bad-habit",
+      "shady-business",
+      "postman-pat-part-2",
+      "out-of-curiosity",
+      "big-customer",
+      "the-survivalist-path-junkie",
+      "terragroup-employee",
+      "search-mission",
+      "the-survivalist-path-eagle-owl",
+      "an-apple-a-day-keeps-the-doctor-away",
+      "disease-history",
+      "back-door",
+      "classified-technologies",
+      "inventory-check",
+      "documents",
+      "safe-corridor",
+      "the-huntsman-path-factory-chief",
+      "pest-control",
+      "capturing-outposts",
+      "intimidator",
+      "swift-one",
+      "booze",
+      "corporate-secrets",
+      "seaside-vacation",
+      "easy-job-part-2",
+      "cargo-x-part-4",
+      "the-hermit",
+      "missing-cargo",
+      "revision-part-2",
+      "energy-crisis",
+      "overpopulation",
+      "broadcast",
+      "top-secret",
+      "stray-dogs",
+      "drug-trafficking",
+      "reconnaissance"
+    ],
+    "kappaRequired": true,
+    "description": "Find 1 Firesteel in raid; Find 1 Axe in raid; and more, for Fence."
+  },
+  {
+    "name": "Corporate Secrets",
+    "id": "corporate-secrets",
+    "prerequisites": [
+      "farming-part-3"
+    ],
+    "kappaRequired": true,
+    "description": "Find Water pump operation data on a map; Find Pumping station operation report on a map, for Mechanic."
+  },
+  {
+    "name": "Counteraction",
+    "id": "counteraction",
+    "prerequisites": [
+      "the-punisher-part-4"
+    ],
+    "kappaRequired": false,
+    "description": "Kill 20 BEARs; Hand over 20 BEAR, for Peacekeeper."
+  },
+  {
+    "name": "Courtesy visit",
+    "id": "courtesy-visit",
+    "prerequisites": [
+      "the-survivalist-path-tough-guy"
+    ],
+    "kappaRequired": true,
+    "description": "Locate Priest house; Locate Fisherman house; and more, for Jaeger."
+  },
+  {
+    "name": "Crisis",
+    "id": "crisis",
+    "prerequisites": [],
+    "kappaRequired": false,
+    "description": "Find 5 Defibrillator in raid; Find 5 OScope in raid; and more, for Therapist."
+  },
+  {
+    "name": "Database - Part 1",
+    "id": "database-part-1",
+    "prerequisites": [
+      "big-sale"
+    ],
+    "kappaRequired": true,
+    "description": "Find Goshan cargo manifest on a map; Find OLI cargo manifest on a map; and more, for Ragman."
+  },
+  {
+    "name": "Database - Part 2",
+    "id": "database-part-2",
+    "prerequisites": [
+      "database-part-1"
+    ],
+    "kappaRequired": true,
+    "description": "Obtain the OLI Log.; Find OLI cargo route documents on a map, for Ragman."
+  },
+  {
+    "name": "Debut",
+    "id": "debut",
+    "prerequisites": [],
+    "kappaRequired": true,
+    "description": "Kill 5 Scavs; Hand over 2 MP-133, for Prapor."
+  },
+  {
+    "name": "Decontamination Service",
+    "id": "decontamination-service",
+    "prerequisites": [
+      "health-care-privacy-part-5",
+      "private-clinic"
+    ],
+    "kappaRequired": true,
+    "description": "Kill 40 Scavs, for Therapist."
+  },
+  {
+    "name": "Delivery from the past",
+    "id": "delivery-from-the-past",
+    "prerequisites": [
+      "checking"
+    ],
+    "kappaRequired": true,
+    "description": "Obtain the Director's; Find Secure case for documents 0022 on a map; and more, for Prapor."
+  },
+  {
+    "name": "Disease history",
+    "id": "disease-history",
+    "prerequisites": [
+      "pharmacist"
+    ],
+    "kappaRequired": true,
+    "description": "Obtain the RB-KSM; Obtain the RB-SMP; and more, for Therapist."
+  },
+  {
+    "name": "Documents",
+    "id": "documents",
+    "prerequisites": [
+      "no-place-for-renegades"
+    ],
+    "kappaRequired": true,
+    "description": "Find Military documents No.1 on a map; Find Military documents No.2 on a map; and more, for Prapor."
+  },
+  {
+    "name": "Dressed to kill",
+    "id": "dressed-to-kill",
+    "prerequisites": [
+      "the-blood-of-war-part-1"
+    ],
+    "kappaRequired": true,
+    "description": "Find 2 Ushanka in raid; Find 2 Cowboy in raid, for Ragman."
+  },
+  {
+    "name": "Drug Trafficking",
+    "id": "drug-trafficking",
+    "prerequisites": [
+      "lost-contact"
+    ],
+    "kappaRequired": true,
+    "description": "Locate Drug Lab; Mark Drug Lab, for Therapist."
+  },
+  {
+    "name": "Eagle Eye",
+    "id": "eagle-eye",
+    "prerequisites": [
+      "scrap-metal"
+    ],
+    "kappaRequired": true,
+    "description": "Find SAS disk 1 on a map; Find SAS disk 2 on a map, for Peacekeeper."
+  },
+  {
+    "name": "Easy Job - Part 1",
+    "id": "easy-job-part-1",
+    "prerequisites": [
+      "the-punisher-part-2"
+    ],
+    "kappaRequired": true,
+    "description": "Mark Helicopter, for Prapor."
+  },
+  {
+    "name": "Easy Job - Part 2",
+    "id": "easy-job-part-2",
+    "prerequisites": [
+      "easy-job-part-1"
+    ],
+    "kappaRequired": true,
+    "description": "Kill 20 Rogues, for Prapor."
+  },
+  {
+    "name": "Energy Crisis",
+    "id": "energy-crisis",
+    "prerequisites": [],
+    "kappaRequired": true,
+    "description": "Mark Fuel Tanks; Mark Tanker Truck 1; and more, for Mechanic."
+  },
+  {
+    "name": "Escort",
+    "id": "escort",
+    "prerequisites": [
+      "the-punisher-part-6"
+    ],
+    "kappaRequired": false,
+    "description": "You must achieve a 'Survived' or 'Run Through' status on every raid while on this quest; Kill 4 PMCs, for Prapor."
+  },
+  {
+    "name": "Farming - Part 1",
+    "id": "farming-part-1",
+    "prerequisites": [
+      "gunsmith-part-1"
+    ],
+    "kappaRequired": true,
+    "description": "Plant Toolset, for Mechanic."
+  },
+  {
+    "name": "Farming - Part 2",
+    "id": "farming-part-2",
+    "prerequisites": [
+      "farming-part-1"
+    ],
+    "kappaRequired": true,
+    "description": "Find 2 Cord in raid; Find 4 T-Plug in raid; and more, for Mechanic."
+  },
+  {
+    "name": "Farming - Part 3",
+    "id": "farming-part-3",
+    "prerequisites": [
+      "farming-part-2"
+    ],
+    "kappaRequired": true,
+    "description": "Obtain the Director's; Find Package with graphics cards on a map, for Mechanic."
+  },
+  {
+    "name": "Farming - Part 4",
+    "id": "farming-part-4",
+    "prerequisites": [
+      "farming-part-3"
+    ],
+    "kappaRequired": true,
+    "description": "Find 3 GPU in raid; Find 8 CPU fan in raid, for Mechanic."
+  },
+  {
+    "name": "Fertilizers",
+    "id": "fertilizers",
+    "prerequisites": [
+      "farming-part-4"
+    ],
+    "kappaRequired": true,
+    "description": "Find 5 Wires in raid; Find 5 Caps in raid, for Mechanic."
+  },
+  {
+    "name": "Fishing Gear",
+    "id": "fishing-gear",
+    "prerequisites": [
+      "friend-from-the-west-part-2"
+    ],
+    "kappaRequired": true,
+    "description": "Plant SV-98; Plant MultiTool, for Peacekeeper."
+  },
+  {
+    "name": "Fishing place",
+    "id": "fishing-place",
+    "prerequisites": [
+      "the-huntsman-path-forest-cleaning"
+    ],
+    "kappaRequired": true,
+    "description": "Find 2 Access in raid, for Jaeger."
+  },
+  {
+    "name": "Flint",
+    "id": "flint",
+    "prerequisites": [
+      "chumming"
+    ],
+    "kappaRequired": true,
+    "description": "Reach level 6 Stress Resistance skill, for Skier."
+  },
+  {
+    "name": "Friend from the West - Part 1",
+    "id": "friend-from-the-west-part-1",
+    "prerequisites": [
+      "golden-swag"
+    ],
+    "kappaRequired": true,
+    "description": "Kill 7 PMCs; Find 7 USEC in raid, for Skier."
+  },
+  {
+    "name": "Friend from the West - Part 2",
+    "id": "friend-from-the-west-part-2",
+    "prerequisites": [
+      "friend-from-the-west-part-1"
+    ],
+    "kappaRequired": true,
+    "description": "Hand over 6000 USD, for Skier."
+  },
+  {
+    "name": "General wares",
+    "id": "general-wares",
+    "prerequisites": [
+      "pharmacist"
+    ],
+    "kappaRequired": true,
+    "description": "Find 15 Tushonka in raid, for Therapist."
+  },
+  {
+    "name": "Golden swag",
+    "id": "golden-swag",
+    "prerequisites": [
+      "what-s-on-the-flash-drive"
+    ],
+    "kappaRequired": true,
+    "description": "Obtain the Dorm 303; Obtain the Cabin; and more, for Skier."
+  },
+  {
+    "name": "Gratitude",
+    "id": "gratitude",
+    "prerequisites": [
+      "database-part-2",
+      "dressed-to-kill"
+    ],
+    "kappaRequired": true,
+    "description": "Plant Ghost; Plant Shemagh; and more, for Ragman."
+  },
+  {
+    "name": "Grenadier",
+    "id": "grenadier",
+    "prerequisites": [
+      "shaking-up-teller"
+    ],
+    "kappaRequired": true,
+    "description": "Kill 8 PMCs, for Prapor."
+  },
+  {
+    "name": "Gunsmith - Part 1",
+    "id": "gunsmith-part-1",
+    "prerequisites": [],
+    "kappaRequired": true,
+    "description": "Assemble a custom MP-133, for Mechanic."
+  },
+  {
+    "name": "Gunsmith - Part 10",
+    "id": "gunsmith-part-10",
+    "prerequisites": [
+      "gunsmith-part-9"
+    ],
+    "kappaRequired": true,
+    "description": "Assemble a custom AK-105, for Mechanic."
+  },
+  {
+    "name": "Gunsmith - Part 11",
+    "id": "gunsmith-part-11",
+    "prerequisites": [
+      "gunsmith-part-10"
+    ],
+    "kappaRequired": true,
+    "description": "Assemble a custom AS VAL, for Mechanic."
+  },
+  {
+    "name": "Gunsmith - Part 12",
+    "id": "gunsmith-part-12",
+    "prerequisites": [
+      "gunsmith-part-11"
+    ],
+    "kappaRequired": true,
+    "description": "Assemble a custom AK-102, for Mechanic."
+  },
+  {
+    "name": "Gunsmith - Part 13",
+    "id": "gunsmith-part-13",
+    "prerequisites": [
+      "gunsmith-part-12"
+    ],
+    "kappaRequired": true,
+    "description": "Assemble a custom MPX, for Mechanic."
+  },
+  {
+    "name": "Gunsmith - Part 14",
+    "id": "gunsmith-part-14",
+    "prerequisites": [
+      "gunsmith-part-13"
+    ],
+    "kappaRequired": true,
+    "description": "Assemble a custom AKMN, for Mechanic."
+  },
+  {
+    "name": "Gunsmith - Part 15",
+    "id": "gunsmith-part-15",
+    "prerequisites": [
+      "gunsmith-part-14"
+    ],
+    "kappaRequired": true,
+    "description": "Assemble a custom M1A, for Mechanic."
+  },
+  {
+    "name": "Gunsmith - Part 16",
+    "id": "gunsmith-part-16",
+    "prerequisites": [
+      "gunsmith-part-15"
+    ],
+    "kappaRequired": true,
+    "description": "Assemble a custom M4A1, for Mechanic."
+  },
+  {
+    "name": "Gunsmith - Part 2",
+    "id": "gunsmith-part-2",
+    "prerequisites": [
+      "gunsmith-part-1"
+    ],
+    "kappaRequired": true,
+    "description": "Assemble a custom AKS-74U, for Mechanic."
+  },
+  {
+    "name": "Gunsmith - Part 3",
+    "id": "gunsmith-part-3",
+    "prerequisites": [
+      "gunsmith-part-1"
+    ],
+    "kappaRequired": true,
+    "description": "Assemble a custom MP5, for Mechanic."
+  },
+  {
+    "name": "Gunsmith - Part 4",
+    "id": "gunsmith-part-4",
+    "prerequisites": [
+      "gunsmith-part-3"
+    ],
+    "kappaRequired": true,
+    "description": "Assemble a custom M4A1, for Mechanic."
+  },
+  {
+    "name": "Gunsmith - Part 5",
+    "id": "gunsmith-part-5",
+    "prerequisites": [
+      "gunsmith-part-4"
+    ],
+    "kappaRequired": true,
+    "description": "Assemble a custom DVL-10, for Mechanic."
+  },
+  {
+    "name": "Gunsmith - Part 6",
+    "id": "gunsmith-part-6",
+    "prerequisites": [
+      "gunsmith-part-5"
+    ],
+    "kappaRequired": true,
+    "description": "Assemble a custom RSASS, for Mechanic."
+  },
+  {
+    "name": "Gunsmith - Part 7",
+    "id": "gunsmith-part-7",
+    "prerequisites": [
+      "gunsmith-part-6"
+    ],
+    "kappaRequired": true,
+    "description": "Assemble a custom M870, for Mechanic."
+  },
+  {
+    "name": "Gunsmith - Part 8",
+    "id": "gunsmith-part-8",
+    "prerequisites": [
+      "gunsmith-part-7"
+    ],
+    "kappaRequired": true,
+    "description": "Assemble a custom AKM, for Mechanic."
+  },
+  {
+    "name": "Gunsmith - Part 9",
+    "id": "gunsmith-part-9",
+    "prerequisites": [
+      "gunsmith-part-8"
+    ],
+    "kappaRequired": true,
+    "description": "Assemble a custom AKS-74N, for Mechanic."
+  },
+  {
+    "name": "Health Care Privacy - Part 1",
+    "id": "health-care-privacy-part-1",
+    "prerequisites": [
+      "pharmacist"
+    ],
+    "kappaRequired": true,
+    "description": "Mark Ambulance 1; Mark Ambulance 2; and more, for Therapist."
+  },
+  {
+    "name": "Health Care Privacy - Part 2",
+    "id": "health-care-privacy-part-2",
+    "prerequisites": [
+      "health-care-privacy-part-1"
+    ],
+    "kappaRequired": true,
+    "description": "Obtain the W306 San; Find Secure case for documents 0060 on a map, for Therapist."
+  },
+  {
+    "name": "Health Care Privacy - Part 3",
+    "id": "health-care-privacy-part-3",
+    "prerequisites": [
+      "health-care-privacy-part-2"
+    ],
+    "kappaRequired": true,
+    "description": "Find Blood sample on a map, for Therapist."
+  },
+  {
+    "name": "Health Care Privacy - Part 4",
+    "id": "health-care-privacy-part-4",
+    "prerequisites": [
+      "health-care-privacy-part-3"
+    ],
+    "kappaRequired": true,
+    "description": "Reach level 4 Health skill, for Therapist."
+  },
+  {
+    "name": "Health Care Privacy - Part 5",
+    "id": "health-care-privacy-part-5",
+    "prerequisites": [
+      "health-care-privacy-part-4"
+    ],
+    "kappaRequired": true,
+    "description": "Plant Kite, for Therapist."
+  },
+  {
+    "name": "Hippocratic Oath",
+    "id": "hippocratic-oath",
+    "prerequisites": [
+      "stirrup",
+      "car-repair"
+    ],
+    "kappaRequired": false,
+    "description": "This quest is only available if you have less than 0.6 repuation with Therapist; Hand over 500 USD, for Therapist."
+  },
+  {
+    "name": "Hot Delivery",
+    "id": "hot-delivery",
+    "prerequisites": [
+      "gratitude"
+    ],
+    "kappaRequired": true,
+    "description": "Plant ComTac 2; Plant 6B47; and more, for Ragman."
+  },
+  {
+    "name": "Humanitarian Supplies",
+    "id": "humanitarian-supplies",
+    "prerequisites": [
+      "eagle-eye"
+    ],
+    "kappaRequired": true,
+    "description": "Mark Un cargo truck 1; Mark Un cargo truck 2; and more, for Peacekeeper."
+  },
+  {
+    "name": "Hunter",
+    "id": "hunter",
+    "prerequisites": [
+      "acquaintance"
+    ],
+    "kappaRequired": false,
+    "description": "Kill 25 Shturman, for Jaeger."
+  },
+  {
+    "name": "Hunting trip",
+    "id": "hunting-trip",
+    "prerequisites": [
+      "the-huntsman-path-woods-keeper"
+    ],
+    "kappaRequired": true,
+    "description": "Kill Shturman, for Jaeger."
+  },
+  {
+    "name": "Ice cream cones",
+    "id": "ice-cream-cones",
+    "prerequisites": [
+      "bad-rep-evidence"
+    ],
+    "kappaRequired": true,
+    "description": "Find 3 6L31 in raid, for Prapor."
+  },
+  {
+    "name": "Import",
+    "id": "import",
+    "prerequisites": [
+      "farming-part-4"
+    ],
+    "kappaRequired": true,
+    "description": "Find 1 RFIDR in raid; Find 1 VPX in raid, for Mechanic."
+  },
+  {
+    "name": "Informed means armed",
+    "id": "informed-means-armed",
+    "prerequisites": [
+      "friend-from-the-west-part-2"
+    ],
+    "kappaRequired": true,
+    "description": "Mark Brutal; Mark Pier; and more, for Skier."
+  },
+  {
+    "name": "Insider",
+    "id": "insider",
+    "prerequisites": [
+      "signal-part-1",
+      "gunsmith-part-3"
+    ],
+    "kappaRequired": true,
+    "description": "Raise Prapor reputation, for Mechanic."
+  },
+  {
+    "name": "Insomnia",
+    "id": "insomnia",
+    "prerequisites": [
+      "grenadier"
+    ],
+    "kappaRequired": true,
+    "description": "Kill 30 PMCs, for Prapor."
+  },
+  {
+    "name": "Intimidator",
+    "id": "intimidator",
+    "prerequisites": [
+      "the-punisher-part-6"
+    ],
+    "kappaRequired": true,
+    "description": "Kill 40 Scavs, for Prapor."
+  },
+  {
+    "name": "Introduction",
+    "id": "introduction",
+    "prerequisites": [],
+    "kappaRequired": true,
+    "description": "Find Jaeger's message on a map, for Mechanic."
+  },
+  {
+    "name": "Inventory check",
+    "id": "inventory-check",
+    "prerequisites": [
+      "a-fuel-matter"
+    ],
+    "kappaRequired": true,
+    "description": "Obtain the RB-ORB1; Obtain the RB-ORB2; and more, for Ragman."
+  },
+  {
+    "name": "Kind of sabotage",
+    "id": "kind-of-sabotage",
+    "prerequisites": [
+      "pharmacist"
+    ],
+    "kappaRequired": true,
+    "description": "Find Secure case for documents 0052 on a map, for Skier."
+  },
+  {
+    "name": "Lend lease - Part 1",
+    "id": "lend-lease-part-1",
+    "prerequisites": [
+      "friend-from-the-west-part-2"
+    ],
+    "kappaRequired": true,
+    "description": "Obtain the W216 San; Obtain the E306 San or E308 San; and more, for Skier."
+  },
+  {
+    "name": "Lend lease - Part 2",
+    "id": "lend-lease-part-2",
+    "prerequisites": [
+      "lend-lease-part-1"
+    ],
+    "kappaRequired": true,
+    "description": "Find 2 Virtex in raid; Find 1 SG-C10 in raid, for Peacekeeper."
+  },
+  {
+    "name": "Living high is not a crime - Part 1",
+    "id": "living-high-is-not-a-crime-part-1",
+    "prerequisites": [
+      "sew-it-good-part-3"
+    ],
+    "kappaRequired": true,
+    "description": "Find 2 Lion in raid; Find 2 Horse in raid; and more, for Ragman."
+  },
+  {
+    "name": "Living high is not a crime - Part 2",
+    "id": "living-high-is-not-a-crime-part-2",
+    "prerequisites": [
+      "the-blood-of-war-part-3",
+      "living-high-is-not-a-crime-part-1"
+    ],
+    "kappaRequired": true,
+    "description": "Find 3 Teapot in raid; Find 2 Vase in raid; and more, for Ragman."
+  },
+  {
+    "name": "Long Line",
+    "id": "long-line",
+    "prerequisites": [
+      "supervisor"
+    ],
+    "kappaRequired": true,
+    "description": "Kill 30 PMCs, for Ragman."
+  },
+  {
+    "name": "Long Road",
+    "id": "long-road",
+    "prerequisites": [
+      "friend-from-the-west-part-2"
+    ],
+    "kappaRequired": true,
+    "description": "Kill 15 Scavs, for Skier."
+  },
+  {
+    "name": "Lost Contact",
+    "id": "lost-contact",
+    "prerequisites": [
+      "health-care-privacy-part-2"
+    ],
+    "kappaRequired": true,
+    "description": "Locate Lost group, for Therapist."
+  },
+  {
+    "name": "Loyalty buyout",
+    "id": "loyalty-buyout",
+    "prerequisites": [
+      [
+        "out-of-curiosity",
+        "big-customer"
+      ]
+    ],
+    "kappaRequired": false,
+    "description": "Hand over 1000000 RUB, for Skier."
+  },
+  {
+    "name": "Make ULTRA Great Again",
+    "id": "make-ultra-great-again",
+    "prerequisites": [
+      "only-business"
+    ],
+    "kappaRequired": true,
+    "description": "Kill 25 Scavs, for Ragman."
+  },
+  {
+    "name": "Mentor",
+    "id": "mentor",
+    "prerequisites": [
+      "wet-job-part-4"
+    ],
+    "kappaRequired": true,
+    "description": "Hand over 50000 EUR, for Peacekeeper."
+  },
+  {
+    "name": "Minibus",
+    "id": "minibus",
+    "prerequisites": [
+      "database-part-2"
+    ],
+    "kappaRequired": true,
+    "description": "Mark Minibus 1; Mark Minibus 2; and more, for Ragman."
+  },
+  {
+    "name": "Missing Cargo",
+    "id": "missing-cargo",
+    "prerequisites": [
+      "long-road"
+    ],
+    "kappaRequired": true,
+    "description": "Locate The crashed helicopter; Find The informant's intelligence folder on a map, for Skier."
+  },
+  {
+    "name": "Night Sweep",
+    "id": "night-sweep",
+    "prerequisites": [],
+    "kappaRequired": false,
+    "description": "Find 12 Knife in raid, for Skier."
+  },
+  {
+    "name": "No Place for Renegades",
+    "id": "no-place-for-renegades",
+    "prerequisites": [
+      "ice-cream-cones",
+      "the-bunker-part-2"
+    ],
+    "kappaRequired": true,
+    "description": "Kill 5 Raiders, for Prapor."
+  },
+  {
+    "name": "No fuss needed",
+    "id": "no-fuss-needed",
+    "prerequisites": [
+      "the-key-to-success"
+    ],
+    "kappaRequired": true,
+    "description": "Raise Therapist reputation, for Ragman."
+  },
+  {
+    "name": "No offence",
+    "id": "no-offence",
+    "prerequisites": [
+      [
+        "chemical-part-4",
+        "out-of-curiosity"
+      ]
+    ],
+    "kappaRequired": false,
+    "description": "Hand over 10 M67, for Prapor."
+  },
+  {
+    "name": "Nostalgia",
+    "id": "nostalgia",
+    "prerequisites": [
+      "courtesy-visit"
+    ],
+    "kappaRequired": true,
+    "description": "Find Jaeger's photo album on a map, for Jaeger."
+  },
+  {
+    "name": "Only business",
+    "id": "only-business",
+    "prerequisites": [],
+    "kappaRequired": true,
+    "description": "Raise Ragman reputation, for Ragman."
+  },
+  {
+    "name": "Operation Aquarius - Part 1",
+    "id": "operation-aquarius-part-1",
+    "prerequisites": [
+      "shortage"
+    ],
+    "kappaRequired": true,
+    "description": "Obtain the Dorm 206; Locate The hidden water in 2-story dorms, room 206, for Therapist."
+  },
+  {
+    "name": "Operation Aquarius - Part 2",
+    "id": "operation-aquarius-part-2",
+    "prerequisites": [
+      "operation-aquarius-part-1"
+    ],
+    "kappaRequired": true,
+    "description": "Kill 15 Scavs, for Therapist."
+  },
+  {
+    "name": "Our Own Land",
+    "id": "our-own-land",
+    "prerequisites": [
+      "the-punisher-part-4"
+    ],
+    "kappaRequired": false,
+    "description": "Kill 20 USECs; Hand over 20 USEC, for Prapor."
+  },
+  {
+    "name": "Out of curiosity",
+    "id": "out-of-curiosity",
+    "prerequisites": [
+      "chemical-part-3"
+    ],
+    "kappaRequired": true,
+    "description": "Mark Transport van, for Therapist."
+  },
+  {
+    "name": "Overpopulation",
+    "id": "overpopulation",
+    "prerequisites": [
+      "spa-tour-part-1"
+    ],
+    "kappaRequired": true,
+    "description": "Kill 12 Scavs, for Peacekeeper."
+  },
+  {
+    "name": "Painkiller",
+    "id": "painkiller",
+    "prerequisites": [
+      "sanitary-standards-part-2"
+    ],
+    "kappaRequired": true,
+    "description": "Find 4 Morphine in raid, for Therapist."
+  },
+  {
+    "name": "Peacekeeping mission",
+    "id": "peacekeeping-mission",
+    "prerequisites": [
+      "lend-lease-part-2"
+    ],
+    "kappaRequired": true,
+    "description": "Kill 12 Scavs, for Peacekeeper."
+  },
+  {
+    "name": "Perfect mediator",
+    "id": "perfect-mediator",
+    "prerequisites": [
+      "shaking-up-teller"
+    ],
+    "kappaRequired": true,
+    "description": "Raise Prapor reputation; Raise Therapist reputation; and more, for Prapor."
+  },
+  {
+    "name": "Pest control",
+    "id": "pest-control",
+    "prerequisites": [
+      "the-huntsman-path-woods-keeper"
+    ],
+    "kappaRequired": true,
+    "description": "Kill 10 Scavs, for Jaeger."
+  },
+  {
+    "name": "Pharmacist",
+    "id": "pharmacist",
+    "prerequisites": [
+      "painkiller"
+    ],
+    "kappaRequired": true,
+    "description": "Obtain the Dorm 114; Find Carbon case on a map, for Therapist."
+  },
+  {
+    "name": "Polikhim hobo",
+    "id": "polikhim-hobo",
+    "prerequisites": [
+      "golden-swag"
+    ],
+    "kappaRequired": true,
+    "description": "Kill 25 Scavs, for Prapor."
+  },
+  {
+    "name": "Postman Pat",
+    "id": "postman-pat",
+    "prerequisites": [
+      "ice-cream-cones"
+    ],
+    "kappaRequired": true,
+    "description": "Find Sealed letter on a map, for Prapor."
+  },
+  {
+    "name": "Postman Pat - Part 2",
+    "id": "postman-pat-part-2",
+    "prerequisites": [
+      "ice-cream-cones"
+    ],
+    "kappaRequired": true,
+    "description": "Find Sealed letter on a map, for Therapist."
+  },
+  {
+    "name": "Private clinic",
+    "id": "private-clinic",
+    "prerequisites": [
+      "health-care-privacy-part-4"
+    ],
+    "kappaRequired": true,
+    "description": "Find 1 OScope in raid; Find 1 LEDX in raid, for Therapist."
+  },
+  {
+    "name": "Psycho Sniper",
+    "id": "psycho-sniper",
+    "prerequisites": [
+      "wet-job-part-6"
+    ],
+    "kappaRequired": true,
+    "description": "Reach level 9 Sniper Rifles skill, for Mechanic."
+  },
+  {
+    "name": "Reconnaissance",
+    "id": "reconnaissance",
+    "prerequisites": [
+      "easy-job-part-1"
+    ],
+    "kappaRequired": true,
+    "description": "Locate first office building roof; Locate second office building roof; and more, for Prapor."
+  },
+  {
+    "name": "Regulated materials",
+    "id": "regulated-materials",
+    "prerequisites": [
+      "polikhim-hobo"
+    ],
+    "kappaRequired": true,
+    "description": "Find 1 Tank battery in raid; Find 5 OFZ in raid, for Prapor."
+  },
+  {
+    "name": "Reserve",
+    "id": "reserve",
+    "prerequisites": [
+      "the-huntsman-path-secured-perimeter"
+    ],
+    "kappaRequired": true,
+    "description": "Locate Food storage, for Jaeger."
+  },
+  {
+    "name": "Revision - Part 1",
+    "id": "revision-part-1",
+    "prerequisites": [
+      "eagle-eye"
+    ],
+    "kappaRequired": true,
+    "description": "Obtain the RB-ST; Mark BMP-2 1; and more, for Peacekeeper."
+  },
+  {
+    "name": "Revision - Part 2",
+    "id": "revision-part-2",
+    "prerequisites": [
+      "eagle-eye"
+    ],
+    "kappaRequired": true,
+    "description": "Mark BRDM 1; Mark BRDM 2; and more, for Peacekeeper."
+  },
+  {
+    "name": "Rigged game",
+    "id": "rigged-game",
+    "prerequisites": [
+      "anesthesia"
+    ],
+    "kappaRequired": true,
+    "description": "Mark Health resort Medical container; Mark Cottages Medical container; and more, for Skier."
+  },
+  {
+    "name": "Safe corridor",
+    "id": "safe-corridor",
+    "prerequisites": [
+      "chemical-part-4"
+    ],
+    "kappaRequired": true,
+    "description": "Kill 10 Scavs, for Skier."
+  },
+  {
+    "name": "Sales Night",
+    "id": "sales-night",
+    "prerequisites": [
+      "gratitude"
+    ],
+    "kappaRequired": true,
+    "description": "\"Survive\" Interchange 7 times (they do not have to be consecutive), for Ragman."
+  },
+  {
+    "name": "Samples",
+    "id": "samples",
+    "prerequisites": [
+      "anesthesia"
+    ],
+    "kappaRequired": true,
+    "description": "Find 1 M.U.L.E. in raid; Find 1 Obdolbos in raid; and more, for Peacekeeper."
+  },
+  {
+    "name": "Sanitary Standards - Part 1",
+    "id": "sanitary-standards-part-1",
+    "prerequisites": [
+      "shortage"
+    ],
+    "kappaRequired": true,
+    "description": "Find 1 GasAn in raid, for Therapist."
+  },
+  {
+    "name": "Sanitary Standards - Part 2",
+    "id": "sanitary-standards-part-2",
+    "prerequisites": [
+      "sanitary-standards-part-1"
+    ],
+    "kappaRequired": true,
+    "description": "Find 2 GasAn in raid, for Therapist."
+  },
+  {
+    "name": "Scavenger",
+    "id": "scavenger",
+    "prerequisites": [
+      "hot-delivery"
+    ],
+    "kappaRequired": true,
+    "description": "Reach level 9 Search skill, for Ragman."
+  },
+  {
+    "name": "Scout",
+    "id": "scout",
+    "prerequisites": [
+      "signal-part-2"
+    ],
+    "kappaRequired": true,
+    "description": "Locate Factory exit 1; Locate Factory exit 2; and more, for Mechanic."
+  },
+  {
+    "name": "Scrap Metal",
+    "id": "scrap-metal",
+    "prerequisites": [
+      "tigr-safari"
+    ],
+    "kappaRequired": true,
+    "description": "Mark T-90 tank 1; Mark T-90 tank 2; and more, for Peacekeeper."
+  },
+  {
+    "name": "Search mission",
+    "id": "search-mission",
+    "prerequisites": [
+      "debut"
+    ],
+    "kappaRequired": true,
+    "description": "Locate Missing convoy; Locate Temporary USEC camp, for Prapor."
+  },
+  {
+    "name": "Seaside Vacation",
+    "id": "seaside-vacation",
+    "prerequisites": [
+      "pharmacist"
+    ],
+    "kappaRequired": true,
+    "description": "Find Informant's briefcase on a map, for Therapist."
+  },
+  {
+    "name": "Setup",
+    "id": "setup",
+    "prerequisites": [
+      "bullshit"
+    ],
+    "kappaRequired": true,
+    "description": "Kill 15 PMCs, for Skier."
+  },
+  {
+    "name": "Sew it good - Part 1",
+    "id": "sew-it-good-part-1",
+    "prerequisites": [
+      "database-part-2"
+    ],
+    "kappaRequired": true,
+    "description": "Find 1 Shmaska in raid; Find 1 Pilgrim in raid, for Ragman."
+  },
+  {
+    "name": "Sew it good - Part 2",
+    "id": "sew-it-good-part-2",
+    "prerequisites": [
+      "sew-it-good-part-1"
+    ],
+    "kappaRequired": true,
+    "description": "Hand over 1 Gzhel-K, for Ragman."
+  },
+  {
+    "name": "Sew it good - Part 3",
+    "id": "sew-it-good-part-3",
+    "prerequisites": [
+      "sew-it-good-part-2"
+    ],
+    "kappaRequired": true,
+    "description": "Hand over 1 6B43, for Ragman."
+  },
+  {
+    "name": "Sew it good - Part 4",
+    "id": "sew-it-good-part-4",
+    "prerequisites": [
+      "sew-it-good-part-3"
+    ],
+    "kappaRequired": true,
+    "description": "Find 2 TV-106 + TV-109 in raid; Find 2 BlackRock in raid, for Ragman."
+  },
+  {
+    "name": "Shady Business",
+    "id": "shady-business",
+    "prerequisites": [
+      "what-s-on-the-flash-drive"
+    ],
+    "kappaRequired": true,
+    "description": "Find 3 Flash drive in raid, for Jaeger."
+  },
+  {
+    "name": "Shaking up teller",
+    "id": "shaking-up-teller",
+    "prerequisites": [
+      "ice-cream-cones"
+    ],
+    "kappaRequired": true,
+    "description": "Obtain the Dorm 203; Find Bank case on a map, for Prapor."
+  },
+  {
+    "name": "Shootout picnic",
+    "id": "shootout-picnic",
+    "prerequisites": [
+      "checking"
+    ],
+    "kappaRequired": true,
+    "description": "Kill 15 Scavs, for Prapor."
+  },
+  {
+    "name": "Shortage",
+    "id": "shortage",
+    "prerequisites": [],
+    "kappaRequired": true,
+    "description": "Find 3 Salewa in raid, for Therapist."
+  },
+  {
+    "name": "Signal - Part 1",
+    "id": "signal-part-1",
+    "prerequisites": [
+      "gunsmith-part-2"
+    ],
+    "kappaRequired": true,
+    "description": "Locate First signal source; Locate Second signal source, for Mechanic."
+  },
+  {
+    "name": "Signal - Part 2",
+    "id": "signal-part-2",
+    "prerequisites": [
+      "signal-part-1"
+    ],
+    "kappaRequired": true,
+    "description": "Find 3 CPU in raid; Find 3 RBattery in raid; and more, for Mechanic."
+  },
+  {
+    "name": "Signal - Part 3",
+    "id": "signal-part-3",
+    "prerequisites": [
+      "signal-part-2"
+    ],
+    "kappaRequired": true,
+    "description": "Mark Antenna 1; Mark Antenna 2; and more, for Mechanic."
+  },
+  {
+    "name": "Signal - Part 4",
+    "id": "signal-part-4",
+    "prerequisites": [
+      "signal-part-3"
+    ],
+    "kappaRequired": true,
+    "description": "Reach level 4 Memory skill, for Mechanic."
+  },
+  {
+    "name": "Silent caliber",
+    "id": "silent-caliber",
+    "prerequisites": [
+      "chumming"
+    ],
+    "kappaRequired": true,
+    "description": "Kill 20 Scavs; Kill 10 PMCs, for Skier."
+  },
+  {
+    "name": "Spa Tour - Part 1",
+    "id": "spa-tour-part-1",
+    "prerequisites": [
+      "humanitarian-supplies"
+    ],
+    "kappaRequired": true,
+    "description": "Kill 7 Scavs, for Peacekeeper."
+  },
+  {
+    "name": "Spa Tour - Part 2",
+    "id": "spa-tour-part-2",
+    "prerequisites": [
+      "spa-tour-part-1"
+    ],
+    "kappaRequired": true,
+    "description": "Mark Helicopter; Mark Safe road, for Peacekeeper."
+  },
+  {
+    "name": "Spa Tour - Part 3",
+    "id": "spa-tour-part-3",
+    "prerequisites": [
+      "spa-tour-part-2"
+    ],
+    "kappaRequired": true,
+    "description": "Find 1 WD-40 in raid; Find 2 Clin in raid; and more, for Peacekeeper."
+  },
+  {
+    "name": "Spa Tour - Part 4",
+    "id": "spa-tour-part-4",
+    "prerequisites": [
+      "spa-tour-part-3"
+    ],
+    "kappaRequired": true,
+    "description": "Obtain the W219 San or W220 San; Locate Generator 1; and more, for Peacekeeper."
+  },
+  {
+    "name": "Spa Tour - Part 5",
+    "id": "spa-tour-part-5",
+    "prerequisites": [
+      "spa-tour-part-4"
+    ],
+    "kappaRequired": true,
+    "description": "Find The key to the closed premises of the sanatorium on a map, for Peacekeeper."
+  },
+  {
+    "name": "Spa Tour - Part 6",
+    "id": "spa-tour-part-6",
+    "prerequisites": [
+      "spa-tour-part-5"
+    ],
+    "kappaRequired": true,
+    "description": "Hand over 8000 USD, for Peacekeeper."
+  },
+  {
+    "name": "Spa Tour - Part 7",
+    "id": "spa-tour-part-7",
+    "prerequisites": [
+      "spa-tour-part-6"
+    ],
+    "kappaRequired": true,
+    "description": "Find 4 Morphine in raid; Find 2 Alkali in raid; and more, for Peacekeeper."
+  },
+  {
+    "name": "Special Equipment",
+    "id": "special-equipment",
+    "prerequisites": [
+      "cleaner"
+    ],
+    "kappaRequired": false,
+    "description": "Find 5 VPX in raid; Find 5 RFIDR in raid; and more, for Peacekeeper."
+  },
+  {
+    "name": "Stirrup",
+    "id": "stirrup",
+    "prerequisites": [
+      "the-extortionist"
+    ],
+    "kappaRequired": true,
+    "description": "Kill 3 PMCs, for Skier."
+  },
+  {
+    "name": "Stray Dogs",
+    "id": "stray-dogs",
+    "prerequisites": [
+      "the-huntsman-path-outcasts"
+    ],
+    "kappaRequired": true,
+    "description": "Kill Death Knight; Kill Big Pipe; and more, for Jaeger."
+  },
+  {
+    "name": "Supervisor",
+    "id": "supervisor",
+    "prerequisites": [
+      "sales-night"
+    ],
+    "kappaRequired": true,
+    "description": "Hand over 1 Goshan reg., for Ragman."
+  },
+  {
+    "name": "Supplier",
+    "id": "supplier",
+    "prerequisites": [],
+    "kappaRequired": true,
+    "description": "Find 1 Module-3M in raid; Find 1 TOZ-106 in raid, for Skier."
+  },
+  {
+    "name": "Supply plans",
+    "id": "supply-plans",
+    "prerequisites": [
+      "pharmacist"
+    ],
+    "kappaRequired": true,
+    "description": "Find Secure case for documents 0052 on a map, for Therapist."
+  },
+  {
+    "name": "Surplus Goods",
+    "id": "surplus-goods",
+    "prerequisites": [
+      "scout"
+    ],
+    "kappaRequired": true,
+    "description": "Obtain the RB-ST; Find MBT navigation complex on a map, for Mechanic."
+  },
+  {
+    "name": "Swift One",
+    "id": "swift-one",
+    "prerequisites": [
+      "the-huntsman-path-sadist"
+    ],
+    "kappaRequired": false,
+    "description": "Kill 20 PMCs, for Jaeger."
+  },
+  {
+    "name": "TerraGroup employee",
+    "id": "terragroup-employee",
+    "prerequisites": [
+      "samples",
+      "the-huntsman-path-sadist"
+    ],
+    "kappaRequired": true,
+    "description": "Obtain the Keycard; Locate Sanitar's workplace; and more, for Peacekeeper."
+  },
+  {
+    "name": "Test drive. Pt. 1",
+    "id": "test-drive-pt-1",
+    "prerequisites": [
+      "grenadier"
+    ],
+    "kappaRequired": true,
+    "description": "Kill 5 PMCs, for Prapor."
+  },
+  {
+    "name": "Textile - Part 1",
+    "id": "textile-part-1",
+    "prerequisites": [
+      "sew-it-good-part-4"
+    ],
+    "kappaRequired": false,
+    "description": "Find 5 Aramid in raid; Find 10 Ripstop in raid; and more, for Ragman."
+  },
+  {
+    "name": "Textile - Part 2",
+    "id": "textile-part-2",
+    "prerequisites": [
+      "textile-part-1"
+    ],
+    "kappaRequired": false,
+    "description": "Find 10 Fleece in raid; Find 10 Cordura in raid; and more, for Ragman."
+  },
+  {
+    "name": "The Blood of War - Part 1",
+    "id": "the-blood-of-war-part-1",
+    "prerequisites": [
+      "big-sale"
+    ],
+    "kappaRequired": true,
+    "description": "Mark Tanker 1; Mark Tanker 2; and more, for Ragman."
+  },
+  {
+    "name": "The Blood of War - Part 2",
+    "id": "the-blood-of-war-part-2",
+    "prerequisites": [
+      "sew-it-good-part-1"
+    ],
+    "kappaRequired": true,
+    "description": "Find 4 FCond in raid, for Ragman."
+  },
+  {
+    "name": "The Blood of War - Part 3",
+    "id": "the-blood-of-war-part-3",
+    "prerequisites": [
+      "the-blood-of-war-part-2"
+    ],
+    "kappaRequired": true,
+    "description": "Mark Fuel stash 1; Mark Fuel stash 2; and more, for Ragman."
+  },
+  {
+    "name": "The Choice",
+    "id": "the-choice",
+    "prerequisites": [
+      "the-punisher-part-6"
+    ],
+    "kappaRequired": false,
+    "description": "Hand over 1 Epsilon, for Fence."
+  },
+  {
+    "name": "The Courier",
+    "id": "the-courier",
+    "prerequisites": [
+      "calibration"
+    ],
+    "kappaRequired": false,
+    "description": "Plant REAP-IR, for Mechanic."
+  },
+  {
+    "name": "The Cult - Part 1",
+    "id": "the-cult-part-1",
+    "prerequisites": [
+      "humanitarian-supplies"
+    ],
+    "kappaRequired": true,
+    "description": "Locate The missing informant, for Peacekeeper."
+  },
+  {
+    "name": "The Cult - Part 2",
+    "id": "the-cult-part-2",
+    "prerequisites": [
+      "the-cult-part-1"
+    ],
+    "kappaRequired": true,
+    "description": "Obtain the Dorm mrk.; Mark Ritual spot; and more, for Peacekeeper."
+  },
+  {
+    "name": "The Extortionist",
+    "id": "the-extortionist",
+    "prerequisites": [
+      "supplier"
+    ],
+    "kappaRequired": true,
+    "description": "Obtain the Unknown; Find Docs 0048 on a map, for Skier."
+  },
+  {
+    "name": "The Hermit",
+    "id": "the-hermit",
+    "prerequisites": [
+      "the-survivalist-path-tough-guy"
+    ],
+    "kappaRequired": true,
+    "description": "Locate The hideout of Jaeger's friend; Find Message for Jaeger on a map, for Jaeger."
+  },
+  {
+    "name": "The Huntsman Path - Factory Chief",
+    "id": "the-huntsman-path-factory-chief",
+    "prerequisites": [
+      "the-huntsman-path-secured-perimeter",
+      "scout"
+    ],
+    "kappaRequired": true,
+    "description": "Kill Tagilla; Find 1 Cap in raid, for Jaeger."
+  },
+  {
+    "name": "The Huntsman Path - Forest Cleaning",
+    "id": "the-huntsman-path-forest-cleaning",
+    "prerequisites": [
+      "the-huntsman-path-secured-perimeter"
+    ],
+    "kappaRequired": true,
+    "description": "Kill 30 Scavs, for Jaeger."
+  },
+  {
+    "name": "The Huntsman Path - Trophy",
+    "id": "the-huntsman-path-trophy",
+    "prerequisites": [
+      "the-huntsman-path-secured-perimeter"
+    ],
+    "kappaRequired": true,
+    "description": "Kill Reshala; Find 1 TT Gold in raid, for Jaeger."
+  },
+  {
+    "name": "The Huntsman Path - Woods Keeper",
+    "id": "the-huntsman-path-woods-keeper",
+    "prerequisites": [
+      "the-huntsman-path-secured-perimeter"
+    ],
+    "kappaRequired": true,
+    "description": "Kill Shturman; Find 1 SSK in raid, for Jaeger."
+  },
+  {
+    "name": "The Huntsman path - Controller",
+    "id": "the-huntsman-path-controller",
+    "prerequisites": [
+      "the-huntsman-path-forest-cleaning"
+    ],
+    "kappaRequired": true,
+    "description": "Kill 2 PMCs, for Jaeger."
+  },
+  {
+    "name": "The Huntsman path - Eraser - Part 1",
+    "id": "the-huntsman-path-eraser-part-1",
+    "prerequisites": [
+      "the-bunker-part-2",
+      "the-huntsman-path-secured-perimeter"
+    ],
+    "kappaRequired": true,
+    "description": "Kill Glukhar, for Jaeger."
+  },
+  {
+    "name": "The Huntsman path - Eraser - Part 2",
+    "id": "the-huntsman-path-eraser-part-2",
+    "prerequisites": [
+      "the-huntsman-path-eraser-part-1"
+    ],
+    "kappaRequired": true,
+    "description": "Kill 6 Raiders, for Jaeger."
+  },
+  {
+    "name": "The Huntsman path - Evil watchman",
+    "id": "the-huntsman-path-evil-watchman",
+    "prerequisites": [
+      "the-huntsman-path-forest-cleaning"
+    ],
+    "kappaRequired": true,
+    "description": "Kill 5 PMCs, for Jaeger."
+  },
+  {
+    "name": "The Huntsman path - Justice",
+    "id": "the-huntsman-path-justice",
+    "prerequisites": [
+      "the-huntsman-path-trophy"
+    ],
+    "kappaRequired": true,
+    "description": "Kill 3 Scavs, for Jaeger."
+  },
+  {
+    "name": "The Huntsman path - Outcasts",
+    "id": "the-huntsman-path-outcasts",
+    "prerequisites": [
+      "the-huntsman-path-trophy"
+    ],
+    "kappaRequired": true,
+    "description": "Kill 10 Rogues, for Jaeger."
+  },
+  {
+    "name": "The Huntsman path - Relentless",
+    "id": "the-huntsman-path-relentless",
+    "prerequisites": [],
+    "kappaRequired": false,
+    "description": "You must achieve a 'Survived' status on every raid while on this quest; Kill Reshala; and more, for Jaeger."
+  },
+  {
+    "name": "The Huntsman path - Sadist",
+    "id": "the-huntsman-path-sadist",
+    "prerequisites": [
+      "colleagues-part-2",
+      "rigged-game",
+      "chemistry-closet"
+    ],
+    "kappaRequired": true,
+    "description": "Kill Sanitar, for Jaeger."
+  },
+  {
+    "name": "The Huntsman path - Secured perimeter",
+    "id": "the-huntsman-path-secured-perimeter",
+    "prerequisites": [
+      "the-survivalist-path-wounded-beast"
+    ],
+    "kappaRequired": true,
+    "description": "Kill 6 PMCs, for Jaeger."
+  },
+  {
+    "name": "The Huntsman path - Sellout",
+    "id": "the-huntsman-path-sellout",
+    "prerequisites": [
+      "sales-night",
+      "the-huntsman-path-secured-perimeter"
+    ],
+    "kappaRequired": true,
+    "description": "Kill Killa; Find 1 Maska-1SCh KE in raid, for Jaeger."
+  },
+  {
+    "name": "The Punisher - Part 1",
+    "id": "the-punisher-part-1",
+    "prerequisites": [
+      "shaking-up-teller"
+    ],
+    "kappaRequired": true,
+    "description": "Kill 15 Scavs, for Prapor."
+  },
+  {
+    "name": "The Punisher - Part 2",
+    "id": "the-punisher-part-2",
+    "prerequisites": [
+      "the-punisher-part-1"
+    ],
+    "kappaRequired": true,
+    "description": "Kill 12 Scavs; Find 7 Half-mask in raid, for Prapor."
+  },
+  {
+    "name": "The Punisher - Part 3",
+    "id": "the-punisher-part-3",
+    "prerequisites": [
+      "the-punisher-part-2"
+    ],
+    "kappaRequired": true,
+    "description": "Kill 25 Scavs, for Prapor."
+  },
+  {
+    "name": "The Punisher - Part 4",
+    "id": "the-punisher-part-4",
+    "prerequisites": [
+      "the-punisher-part-3"
+    ],
+    "kappaRequired": true,
+    "description": "Kill 10 Scavs; Kill 10 PMCs; and more, for Prapor."
+  },
+  {
+    "name": "The Punisher - Part 5",
+    "id": "the-punisher-part-5",
+    "prerequisites": [
+      "the-punisher-part-4"
+    ],
+    "kappaRequired": true,
+    "description": "Kill 10 PMCs; Find 1 AK-74N in raid; and more, for Prapor."
+  },
+  {
+    "name": "The Punisher - Part 6",
+    "id": "the-punisher-part-6",
+    "prerequisites": [
+      "the-punisher-part-5"
+    ],
+    "kappaRequired": true,
+    "description": "Kill 15 PMCs; Hand over 7 USEC; and more, for Prapor."
+  },
+  {
+    "name": "The Tarkov shooter - Part 1",
+    "id": "the-tarkov-shooter-part-1",
+    "prerequisites": [
+      "the-survivalist-path-unprotected-but-dangerous"
+    ],
+    "kappaRequired": true,
+    "description": "Kill 5 Scavs, for Jaeger."
+  },
+  {
+    "name": "The Tarkov shooter - Part 2",
+    "id": "the-tarkov-shooter-part-2",
+    "prerequisites": [
+      "the-tarkov-shooter-part-1"
+    ],
+    "kappaRequired": true,
+    "description": "Kill 3 Any; Kill 2 Any, for Jaeger."
+  },
+  {
+    "name": "The Tarkov shooter - Part 3",
+    "id": "the-tarkov-shooter-part-3",
+    "prerequisites": [
+      "the-tarkov-shooter-part-2"
+    ],
+    "kappaRequired": true,
+    "description": "Kill 3 PMCs, for Jaeger."
+  },
+  {
+    "name": "The Tarkov shooter - Part 4",
+    "id": "the-tarkov-shooter-part-4",
+    "prerequisites": [
+      "the-tarkov-shooter-part-3"
+    ],
+    "kappaRequired": true,
+    "description": "Reach level 3 Sniper Rifles skill, for Jaeger."
+  },
+  {
+    "name": "The Tarkov shooter - Part 5",
+    "id": "the-tarkov-shooter-part-5",
+    "prerequisites": [
+      "the-tarkov-shooter-part-4"
+    ],
+    "kappaRequired": true,
+    "description": "Kill 8 Scavs, for Jaeger."
+  },
+  {
+    "name": "The Tarkov shooter - Part 6",
+    "id": "the-tarkov-shooter-part-6",
+    "prerequisites": [
+      "the-tarkov-shooter-part-5"
+    ],
+    "kappaRequired": true,
+    "description": "Kill 5 Scavs, for Jaeger."
+  },
+  {
+    "name": "The Tarkov shooter - Part 7",
+    "id": "the-tarkov-shooter-part-7",
+    "prerequisites": [
+      "the-tarkov-shooter-part-6"
+    ],
+    "kappaRequired": true,
+    "description": "Kill 5 PMCs, for Jaeger."
+  },
+  {
+    "name": "The Tarkov shooter - Part 8",
+    "id": "the-tarkov-shooter-part-8",
+    "prerequisites": [
+      "the-tarkov-shooter-part-7"
+    ],
+    "kappaRequired": true,
+    "description": "Kill 3 PMCs, for Jaeger."
+  },
+  {
+    "name": "The bunker - Part 1",
+    "id": "the-bunker-part-1",
+    "prerequisites": [
+      "bp-depot"
+    ],
+    "kappaRequired": true,
+    "description": "Locate Underground bunker; Locate Bunker control room, for Prapor."
+  },
+  {
+    "name": "The bunker - Part 2",
+    "id": "the-bunker-part-2",
+    "prerequisites": [
+      "the-bunker-part-1"
+    ],
+    "kappaRequired": true,
+    "description": "Locate White Bishop hermetic door; Locate Black Bishop hermetic door; and more, for Prapor."
+  },
+  {
+    "name": "The guide",
+    "id": "the-guide",
+    "prerequisites": [
+      "wet-job-part-6"
+    ],
+    "kappaRequired": true,
+    "description": "Complete the The guide task for Peacekeeper."
+  },
+  {
+    "name": "The key to success",
+    "id": "the-key-to-success",
+    "prerequisites": [
+      "sew-it-good-part-2"
+    ],
+    "kappaRequired": true,
+    "description": "Find Clothes design handbook Part 1 on a map; Find Clothes design handbook Part 2 on a map, for Ragman."
+  },
+  {
+    "name": "The stylish one",
+    "id": "the-stylish-one",
+    "prerequisites": [
+      "the-key-to-success"
+    ],
+    "kappaRequired": false,
+    "description": "Kill 100 Killa, for Ragman."
+  },
+  {
+    "name": "The survivalist path - Cold blooded",
+    "id": "the-survivalist-path-cold-blooded",
+    "prerequisites": [
+      "the-survivalist-path-wounded-beast"
+    ],
+    "kappaRequired": true,
+    "description": "Kill 2 PMCs, for Jaeger."
+  },
+  {
+    "name": "The survivalist path - Combat medic",
+    "id": "the-survivalist-path-combat-medic",
+    "prerequisites": [
+      "the-survivalist-path-cold-blooded"
+    ],
+    "kappaRequired": true,
+    "description": "Reach level 5 Vitality skill, for Jaeger."
+  },
+  {
+    "name": "The survivalist path - Eagle-owl",
+    "id": "the-survivalist-path-eagle-owl",
+    "prerequisites": [
+      "the-survivalist-path-cold-blooded"
+    ],
+    "kappaRequired": true,
+    "description": "Kill 6 Scavs, for Jaeger."
+  },
+  {
+    "name": "The survivalist path - Junkie",
+    "id": "the-survivalist-path-junkie",
+    "prerequisites": [
+      "the-survivalist-path-cold-blooded"
+    ],
+    "kappaRequired": true,
+    "description": "Kill 15 Scavs, for Jaeger."
+  },
+  {
+    "name": "The survivalist path - Thrifty",
+    "id": "the-survivalist-path-thrifty",
+    "prerequisites": [
+      "acquaintance"
+    ],
+    "kappaRequired": true,
+    "description": "Plant Iskra; Plant Water, for Jaeger."
+  },
+  {
+    "name": "The survivalist path - Tough guy",
+    "id": "the-survivalist-path-tough-guy",
+    "prerequisites": [
+      "the-survivalist-path-wounded-beast"
+    ],
+    "kappaRequired": true,
+    "description": "Kill 3 Scavs, for Jaeger."
+  },
+  {
+    "name": "The survivalist path - Unprotected, but dangerous",
+    "id": "the-survivalist-path-unprotected-but-dangerous",
+    "prerequisites": [
+      "acquaintance"
+    ],
+    "kappaRequired": true,
+    "description": "Kill 5 Scavs, for Jaeger."
+  },
+  {
+    "name": "The survivalist path - Wounded beast",
+    "id": "the-survivalist-path-wounded-beast",
+    "prerequisites": [
+      "the-survivalist-path-thrifty"
+    ],
+    "kappaRequired": true,
+    "description": "Kill 3 Scavs, for Jaeger."
+  },
+  {
+    "name": "The survivalist path - Zhivchik",
+    "id": "the-survivalist-path-zhivchik",
+    "prerequisites": [
+      "the-survivalist-path-thrifty"
+    ],
+    "kappaRequired": true,
+    "description": "Gain the dehydrated status for 5 minutes, for Jaeger."
+  },
+  {
+    "name": "Tigr Safari",
+    "id": "tigr-safari",
+    "prerequisites": [
+      "fishing-gear"
+    ],
+    "kappaRequired": true,
+    "description": "Mark Tigr vehicle 1; Mark Tigr vehicle 2; and more, for Peacekeeper."
+  },
+  {
+    "name": "Top Secret",
+    "id": "top-secret",
+    "prerequisites": [
+      "friend-from-the-west-part-2"
+    ],
+    "kappaRequired": true,
+    "description": "Obtain the Radar; Locate Radar station commandant's office; and more, for Skier."
+  },
+  {
+    "name": "Trust regain",
+    "id": "trust-regain",
+    "prerequisites": [
+      [
+        "chemical-part-4",
+        "big-customer"
+      ]
+    ],
+    "kappaRequired": false,
+    "description": "Hand over 1 Dorm 303; Hand over 1 ZB-014; and more, for Therapist."
+  },
+  {
+    "name": "Vitamins - Part 1",
+    "id": "vitamins-part-1",
+    "prerequisites": [
+      "chemical-part-3"
+    ],
+    "kappaRequired": true,
+    "description": "Obtain the W112 San; Obtain the EMC; and more, for Skier."
+  },
+  {
+    "name": "Vitamins - Part 2",
+    "id": "vitamins-part-2",
+    "prerequisites": [
+      "vitamins-part-1"
+    ],
+    "kappaRequired": true,
+    "description": "Find 4 Respirator in raid; Find 3 Bloodset in raid, for Skier."
+  },
+  {
+    "name": "Wet Job - Part 1",
+    "id": "wet-job-part-1",
+    "prerequisites": [
+      "spa-tour-part-7"
+    ],
+    "kappaRequired": true,
+    "description": "Kill 10 Scavs, for Peacekeeper."
+  },
+  {
+    "name": "Wet Job - Part 2",
+    "id": "wet-job-part-2",
+    "prerequisites": [
+      "wet-job-part-1"
+    ],
+    "kappaRequired": true,
+    "description": "Mark Fisher's dwelling, for Peacekeeper."
+  },
+  {
+    "name": "Wet Job - Part 3",
+    "id": "wet-job-part-3",
+    "prerequisites": [
+      "wet-job-part-2"
+    ],
+    "kappaRequired": true,
+    "description": "Locate Artyom's car, for Peacekeeper."
+  },
+  {
+    "name": "Wet Job - Part 4",
+    "id": "wet-job-part-4",
+    "prerequisites": [
+      "wet-job-part-3"
+    ],
+    "kappaRequired": true,
+    "description": "Find Sliderkey Flash drive on a map, for Peacekeeper."
+  },
+  {
+    "name": "Wet Job - Part 5",
+    "id": "wet-job-part-5",
+    "prerequisites": [
+      "wet-job-part-4"
+    ],
+    "kappaRequired": true,
+    "description": "Obtain the E328 San or San util.; Find Working hard drive on a map, for Peacekeeper."
+  },
+  {
+    "name": "Wet Job - Part 6",
+    "id": "wet-job-part-6",
+    "prerequisites": [
+      "wet-job-part-5"
+    ],
+    "kappaRequired": true,
+    "description": "Reach level 7 Sniper Rifles skill, for Peacekeeper."
+  },
+  {
+    "name": "What's on the flash drive?",
+    "id": "what-s-on-the-flash-drive",
+    "prerequisites": [
+      "the-extortionist"
+    ],
+    "kappaRequired": true,
+    "description": "Find 2 Flash drive in raid, for Skier."
+  }
+]
